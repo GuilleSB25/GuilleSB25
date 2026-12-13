@@ -1,4 +1,4 @@
-# Guillermo Severino Brito
+# Guillermo Severino
 
 ### IT Infrastructure | Networking | Systems Administration | Cybersecurity
 
