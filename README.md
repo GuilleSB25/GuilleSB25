@@ -5,7 +5,7 @@
 IT professional passionate about technology, infrastructure, networking, systems administration, and cybersecurity. I enjoy solving technical problems, implementing solutions, and continuously learning new technologies.
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=GuilleSB25&color=blue" alt="profile views">
-p/>
+<p/>
 
 [LinkedIn](#) · [GitHub](https://github.com/GuilleSB25)
 
